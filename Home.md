@@ -12,7 +12,7 @@ FG er hvilken andel av tiden vi har til disposisjon som timeføres på fakturerb
 Faktureringsgrad er noe hver enkelt konsulent påvirker og hver enkelts største mulighet til å bidra til at Variant skal gjøre det godt økonomisk. I motsetning til OT (se lenger ned) som hver enkelt konsulent ikke så lett kan påvirke.
 
 * Arbeidstimer tilgjengelig (ATT) = Arbeidsdager per måned * 7.5 * Antall ansatte
-* Fakturerbar tid (FTG) = ATT - FER1001 - VAR1001 - SYK1001 - VEL1001
+* Fakturerbar tid (FTG) = ATT - FER1001 - VAR1001 - SYK1001 - VEL1001. 
 * Timeført tid  = Timer ført i Harvest (Alle timer)
 * Fakturert tid (FT) = Time ført i Harvest som er fakturert kunde. 
 

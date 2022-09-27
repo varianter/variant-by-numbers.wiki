@@ -53,7 +53,7 @@ I Variant er kostnadene omtrent faste. Fast lønn, pensjon, husleie og forsikrin
 Inntektene varierer med antall arbeidsdager i hver måned.
 Så Resultatforutsetninger er antall arbeidsdager i en måned. Forventninger til resultat og resultatgrad ses opp mot forutsetninger.
 For desember trekkes det fra Variantfri i jula, og i juli trekkes det fra 3 uker fellesferie.
-Om man vil ha en enda mer presis beregning (tviler på det) kan man hente ferieplan fra bemanning.
+Om man vil ha en enda mer presis beregning (tviler på det) kan man hente ferieplan og variantdager fra bemanning.
 Resultatforutsetninger er viktige både for måned og kvartal, og kan være interessante også på årsnivå.
 
 ## Dimensjoner

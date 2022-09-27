@@ -44,3 +44,19 @@ Tid ført på SYK1001 er langtidssykefravær. Deler refunderes av NAV
 Tid ført på SYK1000 er korttids sykefravær.
 Sykefravær timer = Tid totalt sykefravær, SYK1000 + SYK 1001
 Sykefravær = Sykefravær timer / ATT
+
+Når man ser egen statistikk for sykefravær har det stor verdi å se andel korttids og andel langtids sykefravær over tid.
+
+## Dimensjoner
+
+Tid: Alle indikatorer ønskes vist per
+
+1. Måned
+2. Kvartal
+3. År
+
+Geografi
+
+* Samlet
+* Per by
+

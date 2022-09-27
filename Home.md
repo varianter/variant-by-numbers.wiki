@@ -4,7 +4,10 @@ Welcome to the variant-by-numbers wiki!
 ## Delmål:
 
 Lage et aggregert datasett med greit API som kan være tilgjengelig for alle å bygge applikasjoner videre på.
+
 Oppdatert månedlig
+
+Utlede ideer til dataprodukter vi kan lage. Kan vi forecaste noe om tiden som kommer?
 
 ## Begreper
 

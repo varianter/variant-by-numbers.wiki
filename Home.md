@@ -28,6 +28,14 @@ Timepris er markedsstyrt og hva Variant kan oppnå i markedet. Vanskelig å påv
 
 OT = Fakturert / FT
 
+### Leveringsgrad
+
+Leveringsgrad, LG er andelen timer vi har levert til kunde (fakturert) i forhold til antall timer vi har solgt (lagt inn i bemanning).
+Leveringsgrad vil kunne gå ned ved mye interntimebruk, eller vi er dårlige til å bemanne/planlegge.
+Bemannet tid hentes fra bemanningssystemet. Det er ikke korrelasjonsid mellom prosjekter eller kunder i bemanning og HArvest, men vi kan se på totalt bemannet per by og sammenligne med timer i harvest per by.
+
+LG = FT / Bemannet tid
+
 ### Sykefravær
 
 Tid ført på SYK1001 er langtidssykefravær. Deler refunderes av NAV

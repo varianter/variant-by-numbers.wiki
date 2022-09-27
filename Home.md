@@ -9,6 +9,8 @@ Oppdatert månedlig
 
 Utlede ideer til dataprodukter vi kan lage. Kan vi forecaste noe om tiden som kommer?
 
+**MVP 10. oktober -> Harvestdata ingested and cleaned fra alle 3 byer.**
+
 ## Begreper
 
 ### Faktureringsgrad

@@ -1,8 +1,9 @@
 Welcome to the variant-by-numbers wiki!
 
 
-
-Begreper
+Målsetninger:
+Lage et aggregert datasett som kan være tilgjengelig for alle å bygge applikasjoner videre på.
+Oppdatert månedlig
 
 ### Faktureringsgrad
 

@@ -6,6 +6,8 @@ Welcome to the variant-by-numbers wiki!
 Lage et aggregert datasett med greit API som kan være tilgjengelig for alle å bygge applikasjoner videre på.
 Oppdatert månedlig
 
+## Begreper
+
 ### Faktureringsgrad
 
 Faktureringsgrad, FG

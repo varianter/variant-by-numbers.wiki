@@ -32,7 +32,9 @@ OT = Fakturert / FT
 
 Leveringsgrad, LG er andelen timer vi har levert til kunde (fakturert) i forhold til antall timer vi har solgt (lagt inn i bemanning).
 Leveringsgrad vil kunne gå ned ved mye interntimebruk, eller vi er dårlige til å bemanne/planlegge.
-Bemannet tid hentes fra bemanningssystemet. Det er ikke korrelasjonsid mellom prosjekter eller kunder i bemanning og HArvest, men vi kan se på totalt bemannet per by og sammenligne med timer i harvest per by.
+Bemannet tid hentes fra bemanningssystemet. Det er ikke korrelasjonsid mellom prosjekter eller kunder i bemanning og Harvest, men vi kan se på totalt bemannet per by og sammenligne med timer i harvest per by.
+
+Om leveringsgrad er lav vil prognoser for Variant bli av dårlig kvalitet, og vi får dårlig styringsgrunnlag. 
 
 LG = FT / Bemannet tid
 

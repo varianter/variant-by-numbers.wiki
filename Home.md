@@ -52,8 +52,9 @@ Når man ser egen statistikk for sykefravær har det stor verdi å se andel kort
 I Variant er kostnadene omtrent faste. Fast lønn, pensjon, husleie og forsikring, og så er det variabel bonus.
 Inntektene varierer med antall arbeidsdager i hver måned.
 Så Resultatforutsetninger er antall arbeidsdager i en måned. Forventninger til resultat og resultatgrad ses opp mot forutsetninger.
-Desember trekkes det fra Variantfri i jula, og i juli trekkes det fra 3 uker fellesferie.
+For desember trekkes det fra Variantfri i jula, og i juli trekkes det fra 3 uker fellesferie.
 Om man vil ha en enda mer presis beregning (tviler på det) kan man hente ferieplan fra bemanning.
+Resultatforutsetninger er viktige både for måned og kvartal, og kan være interessante også på årsnivå.
 
 ## Dimensjoner
 

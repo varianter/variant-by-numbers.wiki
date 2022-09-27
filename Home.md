@@ -1,7 +1,7 @@
 Welcome to the variant-by-numbers wiki!
 
 
-## Delmål:
+## Overordnet:
 
 Lage et aggregert datasett med greit API som kan være tilgjengelig for alle å bygge applikasjoner videre på.
 
@@ -10,6 +10,19 @@ Oppdatert månedlig
 Utlede ideer til dataprodukter vi kan lage. Kan vi forecaste noe om tiden som kommer?
 
 **MVP 10. oktober -> Harvestdata ingested and cleaned fra alle 3 byer.**
+
+### Kildesystemer
+
+1. Harvest (Pri 1)
+ - for 3 byer
+2. Bemanning
+ - Ansattliste
+ - Ferie
+ - Bemannet salg
+3. Unieconomy
+ - Ansiennitet
+ - Resultat
+ - Kostnader
 
 ## Begreper
 

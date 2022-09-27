@@ -12,7 +12,8 @@ FG er hvilken andel av tiden vi har til disposisjon som timeføres på fakturerb
 
 * Arbeidstimer tilgjengelig (ATT) = Arbeidsdager per måned * 7.5 * Antall ansatte
 * Fakturerbar tid (FTG) = ATT - FER1001 - VAR1001 - SYK1001 - VEL1001
-
-Fakturert tid (FT) kommer fra Harvest.
+* Timeført tid = Tiden ført i Harvest (All tid)
+* Fakturert tid = Time ført i Harvest som er fakturert kunde. 
 
 FG = FT/FTG %
+FG2 = Fakturert / Timeført tid. Denne viser totalt brukt tid på kunde sammenlignet med all tilgjengelig tid.

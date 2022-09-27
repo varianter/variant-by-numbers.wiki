@@ -64,6 +64,7 @@ Geografi
 
 Man vil se tall for en måned/kvartal sammenlignet med de andre samme år (bortover), og samme måned/kvartal tidligere år (oppover)
 
+`
 Norge:
 FG    jan  feb
 2021  90%  80%
@@ -73,3 +74,4 @@ Oslo:
 FG    jan  feb
 2021  92%  81%
 2022  88%  
+`

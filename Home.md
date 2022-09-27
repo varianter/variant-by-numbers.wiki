@@ -1,8 +1,9 @@
 Welcome to the variant-by-numbers wiki!
 
 
-Målsetninger:
-Lage et aggregert datasett som kan være tilgjengelig for alle å bygge applikasjoner videre på.
+## Delmål:
+
+Lage et aggregert datasett med greit API som kan være tilgjengelig for alle å bygge applikasjoner videre på.
 Oppdatert månedlig
 
 ### Faktureringsgrad
